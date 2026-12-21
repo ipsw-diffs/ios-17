@@ -1,0 +1,121 @@
+{
+  "catalog_commit": "eff1baf9d605b50b9135388f52448fb5d9feed19",
+  "discovery": {
+    "anchor": {
+      "appledb_path": "osFiles/iPadOS/21x - 17.x/21H440.json",
+      "beta": false,
+      "build": "21H440",
+      "metadata_source": "appledb",
+      "rc": false,
+      "released": "2025-05-19T00:00:00Z",
+      "source": {
+        "input": "iPad_64bit_TouchID_ASTC_17.7.8_21H440_Restore.ipsw",
+        "kind": "ipsw",
+        "sha256": "4310a600c27fa76b660e6222d2ab8da3ca917ebe1360c3a47e9e92139f225294",
+        "size": 6849779407,
+        "url": "https://updates.cdn-apple.com/2025SpringFCS/fullrestores/082-53165/70E3BE3A-3C25-43A0-A8D9-8271C1AA802B/iPad_64bit_TouchID_ASTC_17.7.8_21H440_Restore.ipsw"
+      },
+      "version": "17.7.8"
+    },
+    "appledb": {
+      "commit": "05f8cf79e9c603529a8f4eeb5d718f4c46e7d486",
+      "repository": "https://github.com/littlebyteorg/appledb"
+    },
+    "appledb_platform": "iPadOS",
+    "device": "iPad7,5",
+    "edges": [
+      {
+        "from": {
+          "appledb_path": "osFiles/iPadOS/21x - 17.x/21H461.json",
+          "beta": false,
+          "build": "21H461",
+          "metadata_source": "appledb",
+          "rc": false,
+          "released": "2026-05-11T00:00:00Z",
+          "source": {
+            "input": "iPad_64bit_TouchID_ASTC_17.7.11_21H461_Restore.ipsw",
+            "kind": "ipsw",
+            "sha256": "ef62bc3b566ea10c7cdf10d3de42e3532dca74ed5aef0f15ca62872df8bfc88a",
+            "size": 6849577393,
+            "url": "https://updates.cdn-apple.com/2025SpringFCS/fullrestores/122-77020/D8DBC7A6-00AE-468D-8580-7FE5656EAE45/iPad_64bit_TouchID_ASTC_17.7.11_21H461_Restore.ipsw"
+          },
+          "version": "17.7.11"
+        },
+        "kind": "ipsw",
+        "to": {
+          "appledb_path": "osFiles/iPadOS/21x - 17.x/21H472.json",
+          "beta": false,
+          "build": "21H472",
+          "metadata_source": "appledb",
+          "rc": false,
+          "released": "2026-12-21T00:00:00Z",
+          "source": {
+            "input": "iPad_64bit_TouchID_ASTC_17.7.12_21H472_Restore.ipsw",
+            "kind": "ipsw",
+            "sha256": "9fe2adcca605cebca352a469e6a29027329caa8a77f3c47064df5f6f6e333534",
+            "size": 6850502398,
+            "url": "https://updates.cdn-apple.com/2025SpringFCS/fullrestores/142-81490/56AE3A7E-FF33-449E-A895-28A179483909/iPad_64bit_TouchID_ASTC_17.7.12_21H472_Restore.ipsw"
+          },
+          "version": "17.7.12"
+        }
+      }
+    ],
+    "latest": {
+      "appledb_path": "osFiles/iPadOS/21x - 17.x/21H472.json",
+      "beta": false,
+      "build": "21H472",
+      "metadata_source": "appledb",
+      "rc": false,
+      "released": "2026-12-21T00:00:00Z",
+      "source": {
+        "input": "iPad_64bit_TouchID_ASTC_17.7.12_21H472_Restore.ipsw",
+        "kind": "ipsw",
+        "sha256": "9fe2adcca605cebca352a469e6a29027329caa8a77f3c47064df5f6f6e333534",
+        "size": 6850502398,
+        "url": "https://updates.cdn-apple.com/2025SpringFCS/fullrestores/142-81490/56AE3A7E-FF33-449E-A895-28A179483909/iPad_64bit_TouchID_ASTC_17.7.12_21H472_Restore.ipsw"
+      },
+      "version": "17.7.12"
+    },
+    "major_version": 17,
+    "pallas": {
+      "deferred": [],
+      "queried": false,
+      "used": []
+    },
+    "platform": "iOS",
+    "schema_version": 2,
+    "source_inventory": {
+      "observed": 65,
+      "selected": 3
+    },
+    "status": "candidate",
+    "track_id": "ios-17"
+  },
+  "generator": {
+    "name": "ipsw",
+    "version": "Version: 3.1.763, BuildCommit: ab0a547e4efc722ec57eff055acf183dc29a1a9f"
+  },
+  "inputs": [
+    {
+      "role": "previous",
+      "sha256": "ef62bc3b566ea10c7cdf10d3de42e3532dca74ed5aef0f15ca62872df8bfc88a",
+      "size": 6849577393,
+      "url": "https://updates.cdn-apple.com/2025SpringFCS/fullrestores/122-77020/D8DBC7A6-00AE-468D-8580-7FE5656EAE45/iPad_64bit_TouchID_ASTC_17.7.11_21H461_Restore.ipsw"
+    },
+    {
+      "role": "next",
+      "sha256": "9fe2adcca605cebca352a469e6a29027329caa8a77f3c47064df5f6f6e333534",
+      "size": 6850502398,
+      "url": "https://updates.cdn-apple.com/2025SpringFCS/fullrestores/142-81490/56AE3A7E-FF33-449E-A895-28A179483909/iPad_64bit_TouchID_ASTC_17.7.12_21H472_Restore.ipsw"
+    }
+  ],
+  "schema_version": 1,
+  "signatures": {
+    "commit": "81178cfe6c8869612ef092f6471fce3e17d95b20",
+    "repository": "https://github.com/blacktop/symbolicator"
+  },
+  "source_commit": "e762b775c258508f034c28b53c34309989ffa544",
+  "source_tag": "payload/17_7_11_21H461_vs_17_7_12_21H472",
+  "workflow_commit": "5fff0fadd383941a5c58660a0d81959c0b2aa911",
+  "workflow_run": "https://github.com/ipsw-diffs/ios-17/actions/runs/50881634951"
+}
