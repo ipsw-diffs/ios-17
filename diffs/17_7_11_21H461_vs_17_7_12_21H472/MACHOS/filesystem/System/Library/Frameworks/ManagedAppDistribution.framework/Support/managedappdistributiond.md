@@ -1,0 +1,10 @@
+## managedappdistributiond
+
+> `/System/Library/Frameworks/ManagedAppDistribution.framework/Support/managedappdistributiond`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__const`
+- `__TEXT.__swift5_typeref`
+- `__TEXT.__constg_swiftt`
+- `__DATA.__data`
